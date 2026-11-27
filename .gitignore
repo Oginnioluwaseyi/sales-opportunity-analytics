@@ -1,0 +1,36 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+profiles.yml
+# Private materials (do not place originals in the repository)
+/private/
+/internal/
+/data/raw/
+/data/production/
+# Local artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+__pycache__/
+.venv/
+node_modules/
+*.log
+*.tmp
+~$*
+# dbt outputs
+target/
+dbt_packages/
+logs/
+# Ignore BI backups, not reviewed demo workbooks
+*.twb~
+*.tfl~
+*.pbix.bak
