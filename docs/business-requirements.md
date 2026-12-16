@@ -1,0 +1,3 @@
+# Business requirements
+
+Identify actionable product purchasing gaps using eligible current-year peer demand. Compare accounts within a corporate customer or division, and compare consolidated corporate customers against other customers. Exclude the selected entity from its peer population. Distinguish recovery (prior-year purchases) from new penetration (no purchases in either analyzed year). Rank by peer CY volume and report purchasing-peer penetration and average purchasing-peer volume. Show sales performance, coverage and product adoption. Support account/customer selection, product group filtering, account Top N, chart actions, navigation and About guidance. Region is not a comparison scope. Use synthetic data only; no forecasts or production impact claims.

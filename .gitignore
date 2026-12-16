@@ -1,3 +1,8 @@
+# ============================================================
+# Sales Opportunity Intelligence
+# Git Repository Exclusion Rules
+# ============================================================
+
 # Credentials and local configuration
 .env
 .env.*
@@ -9,28 +14,66 @@
 credentials.json
 secrets.json
 profiles.yml
-# Private materials (do not place originals in the repository)
+
+# Private and confidential materials
 /private/
 /internal/
-/data/raw/
 /data/production/
-# Local artifacts
+
+# Raw data protection
+# Allow only approved synthetic demonstration datasets
+/data/raw/*
+!/data/raw/products.csv
+!/data/raw/customers.csv
+!/data/raw/sales_transactions.csv
+
+# Operating system artifacts
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Local development configuration
 .vscode/
 .idea/
 __pycache__/
 .venv/
 node_modules/
+
+# Temporary files and logs
 *.log
 *.tmp
 ~$*
-# dbt outputs
+
+# dbt generated outputs
 target/
 dbt_packages/
 logs/
-# Ignore BI backups, not reviewed demo workbooks
+
+# Business intelligence backup files
 *.twb~
 *.tfl~
 *.pbix.bak
+
+# Tableau temporary and recovery files
+*.twbr
+*.tflr
+
+# Tableau local working files
+/dashboards/*.twb
+/src/*.tfl
+
+# Tableau-generated dependency directories
+/dashboards/* Files/
+/src/* Files/
+
+# Internal design reference
+/assets/themes/Tableau Formatting.xlsx
+
+# General backup files
+*.bak
+*.backup
+
+# Temporary release archives
+*.zip
+
+# End of configuration

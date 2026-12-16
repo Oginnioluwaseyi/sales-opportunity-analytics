@@ -1,18 +1,13 @@
 # Release checklist
 
-Status: Pending. All applicable checks must pass before publication. Keep private review evidence outside GitHub.
+- [ ] Reconnect unpackaged workbook to repository CSV and inspect saved XML for personal absolute paths; omit unpackaged definition if not sanitized.
+- [ ] Reconnect unpackaged Prep inputs and change output path in both flow formats; inspect saved archives for private metadata or omit affected artifacts from public release.
+- [ ] Run Tableau runtime checks in validation-results.md, including packaged flow reproduction.
+- [ ] Keep repository private until all confidentiality checks pass.
+- [ ] Confirm only synthetic inputs/output and approved screenshots are staged.
+- [ ] Review .gitignore: original template ignores /data/raw/; selectively allow only the three verified synthetic CSVs if publishing them.
+- [ ] Replace outdated draft docs or remove stale duplicates.
+- [ ] Publish to Tableau Public, verify both dashboards, then add actual URL to README.
+- [ ] Publish GitHub repository and share LinkedIn announcement.
 
-- [ ] Ownership and publication rights confirmed.
-- [ ] All claims accurately distinguish personal work, collaboration and planned features.
-- [ ] Data is synthetic or licensed; provenance documented.
-- [ ] No unauthorized company or individual identifiers, internal metrics or unique proprietary rules.
-- [ ] Combined details reviewed for re-identification risk.
-- [ ] No credentials, internal paths, endpoints or production connections.
-- [ ] Metadata, screenshots, hidden sheets, workbook caches and embedded data inspected.
-- [ ] Git history and all tracked files reviewed for secrets and sensitive information.
-- [ ] Setup instructions reproduced; tests executed and actual results recorded.
-- [ ] Third-party attribution and licensing reviewed.
-- [ ] Placeholders removed; links verified; unused folders removed.
-- [ ] Public-facing content reviewed and approved before changing visibility.
-
-A .gitignore file is not a security control for browser uploads or already tracked files. A disclaimer does not confer publication rights.
+Documentation package does not alter the original Tableau files or publish anything.

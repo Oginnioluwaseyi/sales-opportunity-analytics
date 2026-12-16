@@ -1,13 +1,3 @@
-# Confidentiality and intellectual property
+# Confidentiality
 
-## Intended scope
-This template is for independently developed technical demonstrations using synthetic or appropriately licensed public data. It is not permission to disclose employer or client assets.
-
-## Project-specific disclosure (complete before release)
-- Data provenance and license: [pending]
-- Code and asset provenance: [pending]
-- Third-party dependencies and attribution: [pending]
-- Distinction between demonstration and professional experience: [pending]
-- Publication review: pending
-
-Do not include real organizational or individual identifiers (apart from the intentionally public portfolio author identity), internal metrics, production screenshots, proprietary business logic, internal URLs, credentials, or copied employer code. Review combined details for indirect identification. Keep all original evidence and approval records outside GitHub. Do not assert clearance or independent authorship until verified.
+Only independently generated synthetic data and independently recreated assets are intended for this repository. Do not publish production datasets, corporate screenshots, source systems, credentials, client identifiers or proprietary documentation. The supplied unpackaged workbook and flow contain local absolute paths; the packaged flow also contains a local output path. Keep the repository private until these are removed or the affected artifacts are excluded, and inspect all embedded metadata before publication. Packaged workbook uses a relative data path and its CSV matches the uploaded synthetic output. This is a limited static review, not a guarantee that every metadata element is safe.

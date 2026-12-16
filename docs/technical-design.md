@@ -1,16 +1,3 @@
 # Technical design
 
-## Scope and requirements
-[Define inputs, outputs, constraints and exclusions.]
-
-## Design decisions
-[Explain alternatives and trade-offs.]
-
-## Implementation
-[Document steps, interfaces, data grain or workflow state.]
-
-## Reliability
-[Describe error handling, validation, monitoring and recovery where implemented.]
-
-## Limitations
-[Identify assumptions and unimplemented features.]
+Grain: one row per account_id × product_id for fixed reporting window. Raw transactions are joined to fictional masters on unique IDs. Current fiscal year FY2026 is 2025-10-01 through 2026-09-30; prior FY2025 is 2024-10-01 through 2025-09-30. Rank products by descending total FY2026 units, breaking ties by ascending product ID. Create a constant join key on distinct accounts and ranked products, inner join to scaffold, remove key. Aggregate transactions by account and product before left joining; conditional sums produce CY and PY units. Preserve a historical transaction count before replacing null volumes with zero. Classify CY > 0 as Currently Purchased, otherwise Sales Opportunity; historical status is separate. This is a deliberate independent adaptation: the original documented missing-record logic checked null sales and date, whereas this demo explicitly distinguishes prior-only purchases from never-purchased combinations. All generated volumes are positive, so returns are out of scope. Peer eligibility is evaluated in the dashboard, not inferred from global scaffold gaps.
