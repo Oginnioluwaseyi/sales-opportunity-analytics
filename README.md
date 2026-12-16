@@ -2,6 +2,14 @@
 
 **Oluwaseyi Oginni | Business Intelligence Engineering Portfolio**
 
+## Live Interactive Dashboard
+
+[Explore the interactive Tableau dashboard](https://public.tableau.com/views/sales-opportunity-intelligence/DB01-AccountBenchmarking)
+
+Explore three dynamic customer benchmarking scenarios, identify sales recovery and new penetration opportunities, and interact with portfolio coverage and prioritized sales recommendations.
+
+No Tableau installation is required. All data is synthetic and used for demonstration purposes.
+
 Independent recreation of a solution originally implemented in March 2025. Portfolio recreation completed in December 2026 using synthetic data. Release candidate; interactive verification and confidentiality review remain pending.
 
 ## Business problem
@@ -38,5 +46,3 @@ Open `dashboards/sales-opportunity-intelligence.twbx` in a compatible Tableau De
 
 ## Limitations and attribution
 The demo uses fixed fiscal years FY2025 and FY2026. Peer benchmarks are observed unit volumes, not forecasts. No production financial impact is claimed. The original implementation and ongoing modernization initiative are distinct from this independent recreation. See [confidentiality](CONFIDENTIALITY.md) and [contributions](CONTRIBUTIONS.md).
-
-Interactive Tableau Public link: pending publication.
